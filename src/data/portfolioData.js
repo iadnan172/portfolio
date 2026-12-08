@@ -101,7 +101,7 @@ export const portfolioData = {
   ]
 };
 
-export const RESUME_URL = "/ADNAN_PATHAN_DEVOPS_1_5_RESUME.pdf";
+export const RESUME_URL = "/ADNAN_PATHAN_DEVOPS_2_RESUME.pdf";
 
 export const ALL_COMMANDS = [
   'whois adnan', 'about', 'ls', 'skills', 'stats', 'resume', 'cv', 'download-resume',
